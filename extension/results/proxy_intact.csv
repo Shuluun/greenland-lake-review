@@ -1,0 +1,4 @@
+year,source,n,reviews,basins,hf,candidates,misses,model,hits,flagged,correct_flags,incorrect_flags,review_random_expected
+2022,listed,276,27,7,32,29,0,LR,0,247,32,215,0.000000
+2022,union,276,27,7,32,33,1,LR,1,243,31,212,0.818182
+2022,positive_only,276,27,7,32,276,32,LR,1,0,0,0,3.130435

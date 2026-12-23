@@ -1,0 +1,47 @@
+{
+  "split_name": "essd_CW_2019only",
+  "mode": "single_year",
+  "description": "Single-year benchmark split: the 1,000 CW2019 lakes partitioned by class-stratified random sampling into disjoint train/validation/test sets.",
+  "year": 2019,
+  "labels_csv": [
+    "labels/labels_CW_2019.csv"
+  ],
+  "seed": 42,
+  "source_pool_size": 1000,
+  "sizes": {
+    "train": 600,
+    "val": 200,
+    "test": 200
+  },
+  "class_map": {
+    "ND": 0,
+    "HF": 1,
+    "MD": 2,
+    "LD": 3,
+    "CD": 4
+  },
+  "class_distribution": {
+    "train": {
+      "ND": 82,
+      "HF": 110,
+      "MD": 98,
+      "LD": 196,
+      "CD": 114
+    },
+    "val": {
+      "ND": 28,
+      "HF": 37,
+      "MD": 33,
+      "LD": 65,
+      "CD": 37
+    },
+    "test": {
+      "ND": 27,
+      "HF": 37,
+      "MD": 32,
+      "LD": 66,
+      "CD": 38
+    }
+  },
+  "train_ids_are_nested_stratified": true
+}

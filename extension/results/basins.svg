@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="742" viewBox="0 0 1160 742" role="img" aria-labelledby="title desc">
+<title id="title">Additional matches and missed hydrofracture labels per 100 reviews</title>
+<desc id="desc">Under the original thinning masks both seasons show extra matches, but interval estimates of extra hydrofracture hits span zero. Patterns vary with the removal mechanism and ranker.</desc>
+<rect width="1160" height="742" fill="#ffffff"/>
+<g font-family="DejaVu Sans,Arial,sans-serif">
+<text x="28" y="37" font-size="14" fill="#007669" font-weight="700" text-anchor="start">GREENLAND    /    ARCHIVE REVIEW</text>
+<text x="28" y="76" font-size="30" fill="#162e43" font-weight="700" text-anchor="start">Does a closer match bring back more missed labels?</text>
+<text x="28" y="108" font-size="16" fill="#455d70" font-weight="400" text-anchor="start">Midpoint minus random date per 100 reviews. Dots show means. Lines show the middle 95% of basin resamples.</text>
+<rect x="20" y="127" width="1120" height="60" fill="#eaf2f7"/>
+<text x="30" y="162" font-size="16" fill="#162e43" font-weight="700" text-anchor="start">Dates removed</text>
+<text x="216" y="162" font-size="16" fill="#162e43" font-weight="700" text-anchor="start">Ranker</text>
+<text x="309" y="162" font-size="16" fill="#162e43" font-weight="700" text-anchor="start">Year</text>
+<text x="572" y="151" font-size="17" fill="#135799" font-weight="700" text-anchor="middle">Matches to the full list</text>
+<text x="418" y="177" font-size="13" fill="#455d70" font-weight="400" text-anchor="middle">-4</text>
+<text x="474" y="177" font-size="13" fill="#455d70" font-weight="400" text-anchor="middle">-2</text>
+<text x="530" y="177" font-size="13" fill="#455d70" font-weight="400" text-anchor="middle">0</text>
+<text x="586" y="177" font-size="13" fill="#455d70" font-weight="400" text-anchor="middle">2</text>
+<text x="642" y="177" font-size="13" fill="#455d70" font-weight="400" text-anchor="middle">4</text>
+<text x="698" y="177" font-size="13" fill="#455d70" font-weight="400" text-anchor="middle">6</text>
+<text x="952" y="151" font-size="17" fill="#007669" font-weight="700" text-anchor="middle">Missed HF labels found</text>
+<text x="798" y="177" font-size="13" fill="#455d70" font-weight="400" text-anchor="middle">-4</text>
+<text x="854" y="177" font-size="13" fill="#455d70" font-weight="400" text-anchor="middle">-2</text>
+<text x="910" y="177" font-size="13" fill="#455d70" font-weight="400" text-anchor="middle">0</text>
+<text x="966" y="177" font-size="13" fill="#455d70" font-weight="400" text-anchor="middle">2</text>
+<text x="1022" y="177" font-size="13" fill="#455d70" font-weight="400" text-anchor="middle">4</text>
+<text x="1078" y="177" font-size="13" fill="#455d70" font-weight="400" text-anchor="middle">6</text>
+<rect x="20" y="188" width="1120" height="84" fill="#f4f8fb"/>
+<line x1="20" y1="188" x2="1140" y2="188" stroke="#dce7ef" stroke-width="1"/>
+<line x1="20" y1="272" x2="1140" y2="272" stroke="#dce7ef" stroke-width="1"/>
+<rect x="20" y="356" width="1120" height="84" fill="#f4f8fb"/>
+<line x1="20" y1="356" x2="1140" y2="356" stroke="#dce7ef" stroke-width="1"/>
+<line x1="20" y1="440" x2="1140" y2="440" stroke="#dce7ef" stroke-width="1"/>
+<rect x="20" y="524" width="1120" height="84" fill="#f4f8fb"/>
+<line x1="20" y1="524" x2="1140" y2="524" stroke="#dce7ef" stroke-width="1"/>
+<line x1="418" y1="188" x2="418" y2="608" stroke="#deeaef" stroke-width="1"/>
+<line x1="474" y1="188" x2="474" y2="608" stroke="#deeaef" stroke-width="1"/>
+<line x1="530" y1="188" x2="530" y2="608" stroke="#587083" stroke-width="1.4"/>
+<line x1="586" y1="188" x2="586" y2="608" stroke="#deeaef" stroke-width="1"/>
+<line x1="642" y1="188" x2="642" y2="608" stroke="#deeaef" stroke-width="1"/>
+<line x1="698" y1="188" x2="698" y2="608" stroke="#deeaef" stroke-width="1"/>
+<line x1="798" y1="188" x2="798" y2="608" stroke="#deeaef" stroke-width="1"/>
+<line x1="854" y1="188" x2="854" y2="608" stroke="#deeaef" stroke-width="1"/>
+<line x1="910" y1="188" x2="910" y2="608" stroke="#587083" stroke-width="1.4"/>
+<line x1="966" y1="188" x2="966" y2="608" stroke="#deeaef" stroke-width="1"/>
+<line x1="1022" y1="188" x2="1022" y2="608" stroke="#deeaef" stroke-width="1"/>
+<line x1="1078" y1="188" x2="1078" y2="608" stroke="#deeaef" stroke-width="1"/>
+<text x="30" y="236" font-size="16" fill="#162e43" font-weight="700" text-anchor="start">71 scattered days</text>
+<text x="218" y="236" font-size="15" fill="#162e43" font-weight="400" text-anchor="start">LR</text>
+<text x="310" y="216" font-size="15" fill="#162e43" font-weight="400" text-anchor="start">2019</text>
+<line x1="549.158216" y1="211" x2="644.347548" y2="211" stroke="#135799" stroke-width="3"/>
+<line x1="549.158216" y1="207" x2="549.158216" y2="215" stroke="#135799" stroke-width="2"/>
+<line x1="644.347548" y1="207" x2="644.347548" y2="215" stroke="#135799" stroke-width="2"/>
+<circle cx="603.64" cy="211" r="5.6" stroke="white" stroke-width="1.2" fill="#135799"/>
+<text x="744" y="216" font-size="15" fill="#135799" font-weight="700" text-anchor="end">+2.63</text>
+<line x1="834.024604" y1="211" x2="1015.129304" y2="211" stroke="#007669" stroke-width="3"/>
+<line x1="834.024604" y1="207" x2="834.024604" y2="215" stroke="#007669" stroke-width="2"/>
+<line x1="1015.129304" y1="207" x2="1015.129304" y2="215" stroke="#007669" stroke-width="2"/>
+<circle cx="915.88" cy="211" r="5.6" stroke="white" stroke-width="1.2" fill="#007669"/>
+<text x="1124" y="216" font-size="15" fill="#007669" font-weight="700" text-anchor="end">+0.21</text>
+<text x="310" y="254" font-size="15" fill="#162e43" font-weight="400" text-anchor="start">2018</text>
+<line x1="545.408036" y1="249" x2="617.2166119999999" y2="249" stroke="#135799" stroke-width="3"/>
+<line x1="545.408036" y1="245" x2="545.408036" y2="253" stroke="#135799" stroke-width="2"/>
+<line x1="617.2166119999999" y1="245" x2="617.2166119999999" y2="253" stroke="#135799" stroke-width="2"/>
+<circle cx="582.823876" cy="249" r="5.6" stroke="white" stroke-width="1.2" fill="#135799"/>
+<text x="744" y="254" font-size="15" fill="#135799" font-weight="700" text-anchor="end">+1.89</text>
+<line x1="892.199224" y1="249" x2="991.790072" y2="249" stroke="#007669" stroke-width="3"/>
+<line x1="892.199224" y1="245" x2="892.199224" y2="253" stroke="#007669" stroke-width="2"/>
+<line x1="991.790072" y1="245" x2="991.790072" y2="253" stroke="#007669" stroke-width="2"/>
+<circle cx="924.125384" cy="249" r="5.6" stroke="white" stroke-width="1.2" fill="#007669"/>
+<text x="1124" y="254" font-size="15" fill="#007669" font-weight="700" text-anchor="end">+0.50</text>
+<text x="30" y="320" font-size="16" fill="#162e43" font-weight="700" text-anchor="start">21-day gap</text>
+<text x="218" y="320" font-size="15" fill="#162e43" font-weight="400" text-anchor="start">LR</text>
+<text x="310" y="300" font-size="15" fill="#162e43" font-weight="400" text-anchor="start">2019</text>
+<line x1="521.666668" y1="295" x2="585.154596" y2="295" stroke="#135799" stroke-width="3"/>
+<line x1="521.666668" y1="291" x2="521.666668" y2="299" stroke="#135799" stroke-width="2"/>
+<line x1="585.154596" y1="291" x2="585.154596" y2="299" stroke="#135799" stroke-width="2"/>
+<circle cx="553.333324" cy="295" r="5.6" stroke="white" stroke-width="1.2" fill="#135799"/>
+<text x="744" y="300" font-size="15" fill="#135799" font-weight="700" text-anchor="end">+0.83</text>
+<line x1="874.287904" y1="295" x2="965.555556" y2="295" stroke="#007669" stroke-width="3"/>
+<line x1="874.287904" y1="291" x2="874.287904" y2="299" stroke="#007669" stroke-width="2"/>
+<line x1="965.555556" y1="291" x2="965.555556" y2="299" stroke="#007669" stroke-width="2"/>
+<circle cx="921.666676" cy="295" r="5.6" stroke="white" stroke-width="1.2" fill="#007669"/>
+<text x="1124" y="300" font-size="15" fill="#007669" font-weight="700" text-anchor="end">+0.42</text>
+<text x="310" y="338" font-size="15" fill="#162e43" font-weight="400" text-anchor="start">2018</text>
+<line x1="530.0" y1="333" x2="567.762704" y2="333" stroke="#135799" stroke-width="3"/>
+<line x1="530.0" y1="329" x2="530.0" y2="337" stroke="#135799" stroke-width="2"/>
+<line x1="567.762704" y1="329" x2="567.762704" y2="337" stroke="#135799" stroke-width="2"/>
+<circle cx="545.671628" cy="333" r="5.6" stroke="white" stroke-width="1.2" fill="#135799"/>
+<text x="744" y="338" font-size="15" fill="#135799" font-weight="700" text-anchor="end">+0.56</text>
+<line x1="902.167056" y1="333" x2="927.06796" y2="333" stroke="#007669" stroke-width="3"/>
+<line x1="902.167056" y1="329" x2="902.167056" y2="337" stroke="#007669" stroke-width="2"/>
+<line x1="927.06796" y1="329" x2="927.06796" y2="337" stroke="#007669" stroke-width="2"/>
+<circle cx="916.965168" cy="333" r="5.6" stroke="white" stroke-width="1.2" fill="#007669"/>
+<text x="1124" y="338" font-size="15" fill="#007669" font-weight="700" text-anchor="end">+0.25</text>
+<text x="30" y="404" font-size="16" fill="#162e43" font-weight="700" text-anchor="start">21-day gap</text>
+<text x="218" y="404" font-size="15" fill="#162e43" font-weight="400" text-anchor="start">CNN</text>
+<text x="310" y="384" font-size="15" fill="#162e43" font-weight="400" text-anchor="start">2019</text>
+<line x1="518.01096" y1="379" x2="552.805552" y2="379" stroke="#135799" stroke-width="3"/>
+<line x1="518.01096" y1="375" x2="518.01096" y2="383" stroke="#135799" stroke-width="2"/>
+<line x1="552.805552" y1="375" x2="552.805552" y2="383" stroke="#135799" stroke-width="2"/>
+<circle cx="535.833324" cy="379" r="5.6" stroke="white" stroke-width="1.2" fill="#135799"/>
+<text x="744" y="384" font-size="15" fill="#135799" font-weight="700" text-anchor="end">+0.21</text>
+<line x1="886.666676" y1="379" x2="925.909096" y2="379" stroke="#007669" stroke-width="3"/>
+<line x1="886.666676" y1="375" x2="886.666676" y2="383" stroke="#007669" stroke-width="2"/>
+<line x1="925.909096" y1="375" x2="925.909096" y2="383" stroke="#007669" stroke-width="2"/>
+<circle cx="910.0" cy="379" r="5.6" stroke="white" stroke-width="1.2" fill="#007669"/>
+<text x="1124" y="384" font-size="15" fill="#007669" font-weight="700" text-anchor="end">0.00</text>
+<text x="310" y="422" font-size="15" fill="#162e43" font-weight="400" text-anchor="start">2018</text>
+<line x1="512.212132" y1="417" x2="564.594504" y2="417" stroke="#135799" stroke-width="3"/>
+<line x1="512.212132" y1="413" x2="512.212132" y2="421" stroke="#135799" stroke-width="2"/>
+<line x1="564.594504" y1="413" x2="564.594504" y2="421" stroke="#135799" stroke-width="2"/>
+<circle cx="514.328372" cy="417" r="5.6" stroke="white" stroke-width="1.2" fill="#135799"/>
+<text x="744" y="422" font-size="15" fill="#135799" font-weight="700" text-anchor="end">-0.56</text>
+<line x1="901.529748" y1="417" x2="920.5161" y2="417" stroke="#007669" stroke-width="3"/>
+<line x1="901.529748" y1="413" x2="901.529748" y2="421" stroke="#007669" stroke-width="2"/>
+<line x1="920.5161" y1="413" x2="920.5161" y2="421" stroke="#007669" stroke-width="2"/>
+<circle cx="911.741292" cy="417" r="5.6" stroke="white" stroke-width="1.2" fill="#007669"/>
+<text x="1124" y="422" font-size="15" fill="#007669" font-weight="700" text-anchor="end">+0.06</text>
+<text x="30" y="488" font-size="16" fill="#162e43" font-weight="700" text-anchor="start">Cloud dates</text>
+<text x="218" y="488" font-size="15" fill="#162e43" font-weight="400" text-anchor="start">LR</text>
+<text x="310" y="468" font-size="15" fill="#162e43" font-weight="400" text-anchor="start">2019</text>
+<line x1="491.111108" y1="463" x2="612.80902" y2="463" stroke="#135799" stroke-width="3"/>
+<line x1="491.111108" y1="459" x2="491.111108" y2="467" stroke="#135799" stroke-width="2"/>
+<line x1="612.80902" y1="459" x2="612.80902" y2="467" stroke="#135799" stroke-width="2"/>
+<circle cx="518.333324" cy="463" r="5.6" stroke="white" stroke-width="1.2" fill="#135799"/>
+<text x="744" y="468" font-size="15" fill="#135799" font-weight="700" text-anchor="end">-0.42</text>
+<line x1="821.111116" y1="463" x2="945.848484" y2="463" stroke="#007669" stroke-width="3"/>
+<line x1="821.111116" y1="459" x2="821.111116" y2="467" stroke="#007669" stroke-width="2"/>
+<line x1="945.848484" y1="459" x2="945.848484" y2="467" stroke="#007669" stroke-width="2"/>
+<circle cx="902.222216" cy="463" r="5.6" stroke="white" stroke-width="1.2" fill="#007669"/>
+<text x="1124" y="468" font-size="15" fill="#007669" font-weight="700" text-anchor="end">-0.28</text>
+<text x="310" y="506" font-size="15" fill="#162e43" font-weight="400" text-anchor="start">2018</text>
+<line x1="547.3481" y1="501" x2="684.48538" y2="501" stroke="#135799" stroke-width="3"/>
+<line x1="547.3481" y1="497" x2="547.3481" y2="505" stroke="#135799" stroke-width="2"/>
+<line x1="684.48538" y1="497" x2="684.48538" y2="505" stroke="#135799" stroke-width="2"/>
+<circle cx="641.4428" cy="501" r="5.6" stroke="white" stroke-width="1.2" fill="#135799"/>
+<text x="744" y="506" font-size="15" fill="#135799" font-weight="700" text-anchor="end">+3.98</text>
+<line x1="878.888892" y1="501" x2="978.949944" y2="501" stroke="#007669" stroke-width="3"/>
+<line x1="878.888892" y1="497" x2="878.888892" y2="505" stroke="#007669" stroke-width="2"/>
+<line x1="978.949944" y1="497" x2="978.949944" y2="505" stroke="#007669" stroke-width="2"/>
+<circle cx="933.217236" cy="501" r="5.6" stroke="white" stroke-width="1.2" fill="#007669"/>
+<text x="1124" y="506" font-size="15" fill="#007669" font-weight="700" text-anchor="end">+0.83</text>
+<text x="30" y="572" font-size="16" fill="#162e43" font-weight="700" text-anchor="start">Cloud dates</text>
+<text x="218" y="572" font-size="15" fill="#162e43" font-weight="400" text-anchor="start">CNN</text>
+<text x="310" y="552" font-size="15" fill="#162e43" font-weight="400" text-anchor="start">2019</text>
+<line x1="494.364568" y1="547" x2="592.44658" y2="547" stroke="#135799" stroke-width="3"/>
+<line x1="494.364568" y1="543" x2="494.364568" y2="551" stroke="#135799" stroke-width="2"/>
+<line x1="592.44658" y1="543" x2="592.44658" y2="551" stroke="#135799" stroke-width="2"/>
+<circle cx="530.0" cy="547" r="5.6" stroke="white" stroke-width="1.2" fill="#135799"/>
+<text x="744" y="552" font-size="15" fill="#135799" font-weight="700" text-anchor="end">0.00</text>
+<line x1="813.982484" y1="547" x2="942.277784" y2="547" stroke="#007669" stroke-width="3"/>
+<line x1="813.982484" y1="543" x2="813.982484" y2="551" stroke="#007669" stroke-width="2"/>
+<line x1="942.277784" y1="543" x2="942.277784" y2="551" stroke="#007669" stroke-width="2"/>
+<circle cx="867.222216" cy="547" r="5.6" stroke="white" stroke-width="1.2" fill="#007669"/>
+<text x="1124" y="552" font-size="15" fill="#007669" font-weight="700" text-anchor="end">-1.53</text>
+<text x="310" y="590" font-size="15" fill="#162e43" font-weight="400" text-anchor="start">2018</text>
+<line x1="488.568372" y1="585" x2="562.819724" y2="585" stroke="#135799" stroke-width="3"/>
+<line x1="488.568372" y1="581" x2="488.568372" y2="589" stroke="#135799" stroke-width="2"/>
+<line x1="562.819724" y1="581" x2="562.819724" y2="589" stroke="#135799" stroke-width="2"/>
+<circle cx="523.034832" cy="585" r="5.6" stroke="white" stroke-width="1.2" fill="#135799"/>
+<text x="744" y="590" font-size="15" fill="#135799" font-weight="700" text-anchor="end">-0.25</text>
+<line x1="890.316952" y1="585" x2="947.373728" y2="585" stroke="#007669" stroke-width="3"/>
+<line x1="890.316952" y1="581" x2="890.316952" y2="589" stroke="#007669" stroke-width="2"/>
+<line x1="947.373728" y1="581" x2="947.373728" y2="589" stroke="#007669" stroke-width="2"/>
+<circle cx="922.769484" cy="585" r="5.6" stroke="white" stroke-width="1.2" fill="#007669"/>
+<text x="1124" y="590" font-size="15" fill="#007669" font-weight="700" text-anchor="end">+0.46</text>
+<line x1="20" y1="608" x2="1140" y2="608" stroke="#bcd1df" stroke-width="1"/>
+<text x="28" y="643" font-size="15" fill="#455d70" font-weight="400" text-anchor="start">HF denotes the expert hydrofracture label. LR ranks using seasonal features. CNN ranks the daily time series.</text>
+<text x="28" y="670" font-size="15" fill="#455d70" font-weight="400" text-anchor="start">Each year uses 500 resamples of mapped basins, with ranks and budgets recomputed. Models stay fixed.</text>
+<text x="28" y="697" font-size="15" fill="#455d70" font-weight="400" text-anchor="start">Cloud dates come from three real source lakes and are applied to other archived observations as a simulation.</text>
+<text x="28" y="724" font-size="15" fill="#455d70" font-weight="400" text-anchor="start">Full results include 21 scattered days, equal-day controls and 100 m resampling. The 2022 proxy is separate.</text>
+</g></svg>

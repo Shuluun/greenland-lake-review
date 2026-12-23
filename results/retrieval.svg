@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="555" viewBox="0 0 1050 555" role="img" aria-labelledby="name desc">
+<title id="name">Does recovering the review list recover more hydrofracture labels?</title>
+<desc id="desc">Paired midpoint minus random retrieval. Overlap rises for all designs. Under observed screening with a one kilometre buffer, differences in label hits are 0.000 and 0.002.</desc>
+<rect width="1050" height="555" fill="#f7fafc"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="28" y="39" fill="#142d43" font-size="26" font-weight="700" text-anchor="start">Closer list agreement can coexist with unchanged HF counts</text>
+<text x="28" y="70" fill="#425c70" font-size="16" font-weight="400" text-anchor="start">Midpoint minus random date, in lakes per review list. Each comparison averages 500 paired replays.</text>
+<text x="28" y="111" fill="#142d43" font-size="17" font-weight="700" text-anchor="start">Screening</text>
+<text x="288" y="111" fill="#142d43" font-size="17" font-weight="700" text-anchor="start">Year</text>
+<text x="401" y="111" fill="#142d43" font-size="17" font-weight="700" text-anchor="start">Extra HF labels found</text>
+<text x="760" y="111" fill="#142d43" font-size="17" font-weight="700" text-anchor="start">Extra full-list matches</text>
+<line x1="28" y1="125" x2="1020" y2="125" stroke="#c0ced8" stroke-width="1"/>
+<text x="28" y="177" fill="#142d43" font-size="16" font-weight="400" text-anchor="start">Full archive</text>
+<text x="286" y="159" fill="#425c70" font-size="16" font-weight="400" text-anchor="start">2019</text>
+<line x1="502" y1="137" x2="502" y2="169" stroke="#728d9b" stroke-width="1"/>
+<line x1="502" y1="153" x2="605.54" y2="153" stroke="#006f6b" stroke-width="4"/>
+<circle cx="605.54" cy="153" r="5" fill="#006f6b"/>
+<text x="702" y="159" fill="#006f6b" font-size="16" font-weight="700" text-anchor="end">+0.668</text>
+<line x1="759" y1="137" x2="759" y2="169" stroke="#728d9b" stroke-width="1"/>
+<line x1="759" y1="153" x2="873.912" y2="153" stroke="#006f6b" stroke-width="4"/>
+<circle cx="873.912" cy="153" r="5" fill="#006f6b"/>
+<text x="1008" y="159" fill="#006f6b" font-size="16" font-weight="700" text-anchor="end">+1.026</text>
+<text x="286" y="193" fill="#425c70" font-size="16" font-weight="400" text-anchor="start">2018</text>
+<line x1="502" y1="171" x2="502" y2="203" stroke="#728d9b" stroke-width="1"/>
+<line x1="502" y1="187" x2="446.51" y2="187" stroke="#b04a26" stroke-width="4"/>
+<circle cx="446.51" cy="187" r="5" fill="#b04a26"/>
+<text x="702" y="193" fill="#b04a26" font-size="16" font-weight="700" text-anchor="end">-0.358</text>
+<line x1="759" y1="171" x2="759" y2="203" stroke="#728d9b" stroke-width="1"/>
+<line x1="759" y1="187" x2="904.376" y2="187" stroke="#006f6b" stroke-width="4"/>
+<circle cx="904.376" cy="187" r="5" fill="#006f6b"/>
+<text x="1008" y="193" fill="#006f6b" font-size="16" font-weight="700" text-anchor="end">+1.298</text>
+<line x1="28" y1="211" x2="1020" y2="211" stroke="#dce5ec" stroke-width="1"/>
+<text x="28" y="262" fill="#142d43" font-size="16" font-weight="400" text-anchor="start">Full archive + 1 km</text>
+<text x="286" y="244" fill="#425c70" font-size="16" font-weight="400" text-anchor="start">2019</text>
+<line x1="502" y1="222" x2="502" y2="254" stroke="#728d9b" stroke-width="1"/>
+<line x1="502" y1="238" x2="564.31" y2="238" stroke="#006f6b" stroke-width="4"/>
+<circle cx="564.31" cy="238" r="5" fill="#006f6b"/>
+<text x="702" y="244" fill="#006f6b" font-size="16" font-weight="700" text-anchor="end">+0.402</text>
+<line x1="759" y1="222" x2="759" y2="254" stroke="#728d9b" stroke-width="1"/>
+<line x1="759" y1="238" x2="851.512" y2="238" stroke="#006f6b" stroke-width="4"/>
+<circle cx="851.512" cy="238" r="5" fill="#006f6b"/>
+<text x="1008" y="244" fill="#006f6b" font-size="16" font-weight="700" text-anchor="end">+0.826</text>
+<text x="286" y="278" fill="#425c70" font-size="16" font-weight="400" text-anchor="start">2018</text>
+<line x1="502" y1="256" x2="502" y2="288" stroke="#728d9b" stroke-width="1"/>
+<line x1="502" y1="272" x2="401.87" y2="272" stroke="#b04a26" stroke-width="4"/>
+<circle cx="401.87" cy="272" r="5" fill="#b04a26"/>
+<text x="702" y="278" fill="#b04a26" font-size="16" font-weight="700" text-anchor="end">-0.646</text>
+<line x1="759" y1="256" x2="759" y2="288" stroke="#728d9b" stroke-width="1"/>
+<line x1="759" y1="272" x2="924.312" y2="272" stroke="#006f6b" stroke-width="4"/>
+<circle cx="924.312" cy="272" r="5" fill="#006f6b"/>
+<text x="1008" y="278" fill="#006f6b" font-size="16" font-weight="700" text-anchor="end">+1.476</text>
+<line x1="28" y1="296" x2="1020" y2="296" stroke="#dce5ec" stroke-width="1"/>
+<text x="28" y="347" fill="#142d43" font-size="16" font-weight="400" text-anchor="start">Retained dates</text>
+<text x="286" y="329" fill="#425c70" font-size="16" font-weight="400" text-anchor="start">2019</text>
+<line x1="502" y1="307" x2="502" y2="339" stroke="#728d9b" stroke-width="1"/>
+<line x1="502" y1="323" x2="515.02" y2="323" stroke="#006f6b" stroke-width="4"/>
+<circle cx="515.02" cy="323" r="5" fill="#006f6b"/>
+<text x="702" y="329" fill="#006f6b" font-size="16" font-weight="700" text-anchor="end">+0.084</text>
+<line x1="759" y1="307" x2="759" y2="339" stroke="#728d9b" stroke-width="1"/>
+<line x1="759" y1="323" x2="792.152" y2="323" stroke="#006f6b" stroke-width="4"/>
+<circle cx="792.152" cy="323" r="5" fill="#006f6b"/>
+<text x="1008" y="329" fill="#006f6b" font-size="16" font-weight="700" text-anchor="end">+0.296</text>
+<text x="286" y="363" fill="#425c70" font-size="16" font-weight="400" text-anchor="start">2018</text>
+<line x1="502" y1="341" x2="502" y2="373" stroke="#728d9b" stroke-width="1"/>
+<line x1="502" y1="357" x2="525.56" y2="357" stroke="#006f6b" stroke-width="4"/>
+<circle cx="525.56" cy="357" r="5" fill="#006f6b"/>
+<text x="702" y="363" fill="#006f6b" font-size="16" font-weight="700" text-anchor="end">+0.152</text>
+<line x1="759" y1="341" x2="759" y2="373" stroke="#728d9b" stroke-width="1"/>
+<line x1="759" y1="357" x2="856.44" y2="357" stroke="#006f6b" stroke-width="4"/>
+<circle cx="856.44" cy="357" r="5" fill="#006f6b"/>
+<text x="1008" y="363" fill="#006f6b" font-size="16" font-weight="700" text-anchor="end">+0.870</text>
+<line x1="28" y1="381" x2="1020" y2="381" stroke="#dce5ec" stroke-width="1"/>
+<rect x="15" y="384" width="1016" height="83" rx="5" fill="#daeee9"/>
+<text x="28" y="432" fill="#142d43" font-size="16" font-weight="700" text-anchor="start">Retained dates + 1 km</text>
+<text x="286" y="414" fill="#425c70" font-size="16" font-weight="400" text-anchor="start">2019</text>
+<line x1="502" y1="392" x2="502" y2="424" stroke="#728d9b" stroke-width="1"/>
+<line x1="502" y1="408" x2="502.0" y2="408" stroke="#425c70" stroke-width="4"/>
+<circle cx="502.0" cy="408" r="5" fill="#425c70"/>
+<text x="702" y="414" fill="#425c70" font-size="16" font-weight="700" text-anchor="end">0.000</text>
+<line x1="759" y1="392" x2="759" y2="424" stroke="#728d9b" stroke-width="1"/>
+<line x1="759" y1="408" x2="779.608" y2="408" stroke="#006f6b" stroke-width="4"/>
+<circle cx="779.608" cy="408" r="5" fill="#006f6b"/>
+<text x="1008" y="414" fill="#006f6b" font-size="16" font-weight="700" text-anchor="end">+0.184</text>
+<text x="286" y="448" fill="#425c70" font-size="16" font-weight="400" text-anchor="start">2018</text>
+<line x1="502" y1="426" x2="502" y2="458" stroke="#728d9b" stroke-width="1"/>
+<line x1="502" y1="442" x2="502.31" y2="442" stroke="#006f6b" stroke-width="4"/>
+<circle cx="502.31" cy="442" r="5" fill="#006f6b"/>
+<text x="702" y="448" fill="#006f6b" font-size="16" font-weight="700" text-anchor="end">+0.002</text>
+<line x1="759" y1="426" x2="759" y2="458" stroke="#728d9b" stroke-width="1"/>
+<line x1="759" y1="442" x2="806.488" y2="442" stroke="#006f6b" stroke-width="4"/>
+<circle cx="806.488" cy="442" r="5" fill="#006f6b"/>
+<text x="1008" y="448" fill="#006f6b" font-size="16" font-weight="700" text-anchor="end">+0.424</text>
+<text x="28" y="500" fill="#425c70" font-size="15" font-weight="400" text-anchor="start">HF = expert hydrofracture label. Full lists rank lakes before any simulated date removal.</text>
+<text x="28" y="526" fill="#425c70" font-size="15" font-weight="400" text-anchor="start">The 1 km check excludes nearby training outlines. Replays reuse the same lakes within each year.</text>
+</g></svg>

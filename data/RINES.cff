@@ -1,0 +1,86 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below. The companion paper listed in `preferred-citation` is the long-form description of the dataset and methodology."
+type: dataset
+title: "Central West Greenland Supraglacial Lake Drainage Classification Dataset (2018-2019)"
+abstract: >-
+  Englacial drainage of supraglacial lakes on the Greenland Ice Sheet
+  serve as a full thickness surface-to-bed meltwater delivery system.
+  Downstream impacts of these meltwater transport events on ice stability
+  are not well understood, and there does not yet exist comprehensive
+  identification of these events, which limits inference and stability
+  modeling. To close this gap, we have compiled this dataset of lake
+  drainage events, comprising labeled machine learning-ready imagery
+  stacks for supraglacial lakes from the 2018 and 2019 melt seasons in
+  central-west Greenland. Each lake is labeled by its drainage mechanism
+  into one of five classes: no drainage (ND), hydrofracture (HF), moulin
+  drainage (MD), lateral drainage (LD), or crevasse drainage (CD). Time
+  series satellite (Copernicus Sentinel-2) imagery stacks for each lake,
+  along with their drainage mechanism labels, are contained in the
+  per-lake NetCDF files. This dataset builds upon the foundational work
+  of Dunmire et al., 2025 to enable deep learning computer vision model
+  training for classification of lake drainages based on transient
+  physical spatial features. The dataset has an accompanying open source
+  codebase: https://github.com/jharlanr/sat-tile-stack.
+authors:
+  - family-names: Rines
+    given-names: Joshua H.
+    affiliation: "Department of Geophysics, Stanford University, Stanford, CA 94305, USA"
+    email: jrines@stanford.edu
+  - family-names: Lai
+    given-names: Ching-Yao
+    affiliation: "Department of Geophysics, Stanford University, Stanford, CA 94305, USA"
+  - family-names: Abrahams
+    given-names: Ellianna
+    affiliation: "Department of Geophysics, Stanford University, Stanford, CA 94305, USA; SDSS Center for Computation, Stanford University, Stanford, CA 94305, USA"
+  - family-names: Shahin
+    given-names: Michael G.
+    affiliation: "Department of Earth and Environmental Sciences, University of Pennsylvania, Philadelphia, PA 19104, USA; Center for Remote Sensing and Integrated Systems, University of Kansas, Lawrence, KS 66045, USA"
+  - family-names: Coffey
+    given-names: Niall B.
+    affiliation: "Department of Geophysics, Stanford University, Stanford, CA 94305, USA"
+  - family-names: Lee
+    given-names: Eojin
+    affiliation: "Department of Geophysics, Stanford University, Stanford, CA 94305, USA"
+  - family-names: Stevens
+    given-names: Laura A.
+    affiliation: "Department of Earth Sciences, University of Oxford, Oxford, UK"
+version: "3.0"
+date-released: 2026-09-23
+year: 2026
+license: CC-BY-4.0
+repository-code: "https://github.com/jharlanr/sat-tile-stack"
+doi: "10.25740/sf350xp4038"
+url: "https://purl.stanford.edu/sf350xp4038"
+identifiers:
+  - type: doi
+    value: "10.25740/sf350xp4038"
+    description: "Stanford Digital Repository DOI"
+  - type: url
+    value: "https://purl.stanford.edu/sf350xp4038"
+    description: "Stanford Digital Repository PURL (landing page)"
+preferred-citation:
+  type: article
+  title: "A benchmark deep learning dataset for the classification of supraglacial lake drainage mechanism across the central-west Greenland Ice Sheet"
+  authors:
+    - family-names: Rines
+      given-names: Joshua H.
+    - family-names: Lai
+      given-names: Ching-Yao
+    - family-names: Abrahams
+      given-names: Ellianna
+    - family-names: Shahin
+      given-names: Michael G.
+    - family-names: Coffey
+      given-names: Niall B.
+    - family-names: Lee
+      given-names: Eojin
+    - family-names: Stevens
+      given-names: Laura A.
+  journal: "Earth System Science Data"
+  year: 2026
+  notes: "Companion paper; DOI to be added on acceptance."
+# NOTE: verified 2026-09-20 at https://purl.stanford.edu/sf350xp4038 — this deposit
+# uses a SINGLE concept DOI (10.25740/sf350xp4038) and PURL, both of which resolve to
+# the most recent version. SDR does not mint version-specific DOIs for it, so there is
+# no per-version identifier to add here. Versions are distinguished only by the
+# landing page's version history (v1 2026-03-06, v2 2026-05-28, v3 this release).
