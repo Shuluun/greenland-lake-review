@@ -1,0 +1,9 @@
+# Measurement check before drainage modelling
+
+This is an internal analysis plan, written after the catalogue audit and scene selection and before comparing the newly extracted fractions. It is not an externally registered protocol.
+
+* Use twelve T22WEB L1C products only. Four 2019 dates were chosen for high training-set observation availability. Eight 2022 dates are shared with the 45-column catalogue and favour low scene cloud cover. This convenience sample can test measurement agreement in mostly clear conditions.
+* Use the 2019 training and validation footprints fully inside the tile with a margin. Compare the fixed, metadata-adjusted blue/red ratio rule on a 10 m nominal geographic grid with archived S2_water on the same day. Also check native 10 m centres. Exclude incomplete or cloudy observations. Leave the 2019 test split out.
+* Engineering targets for the geographic reconstruction on the 2019 validation split are at least 30 pairs with archived water fraction above 0.05, mean absolute difference at most 0.03 and absolute mean signed difference at most 0.02 on those wet pairs. Also report all pairs and coverage. These tolerances are judgments about a pilot, not physical accuracy criteria or tests of downstream equivalence.
+* Process 2022 with the same settings on fixed 2019 footprints and separately on repaired 2022 footprints. On identical clear pixels compare fractions with and without the metadata offset. Compare the two outlines only for reciprocal best matches with projected intersection over union at least 0.50. Treat location overlap as geographic, not proof of lake identity.
+* Split the 2022 catalogue counts by zero versus positive and by membership in the image lists. Tabulate how often the independent extraction exceeds 0.05 on the 2022 outline. Do not define every zero as dry or missing. No imputation, model fitting, drainage labels, event timing, peak-normalization or 2023 inputs.

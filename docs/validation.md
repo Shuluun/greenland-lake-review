@@ -1,6 +1,6 @@
 # Can agreement with an earlier list stand in for missed labels found?
 
-**Historical plan.** The [subsequent study](../extension/README.md) tested basin separation and found a measurement mismatch in a 2022 proxy. The 2023 holdout remains unused. No claim of external validation or preregistration.
+**Historical plan.** The [subsequent study](../extension/README.md) tested basin separation and found a measurement mismatch in a 2022 proxy. A [subsequent measurement check](../harmonization/README.md) processed selected 2019 and 2022 L1C scenes. The 2023 holdout remains unused. No claim of external validation or preregistration.
 
 ## What the current work establishes
 

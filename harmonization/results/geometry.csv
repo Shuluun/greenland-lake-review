@@ -1,0 +1,4 @@
+group,n,repaired,max_relative_area_change,median_km2
+catalogue,167,154,0.000000000,0.498504551
+train,166,0,0.000000000,0.261714960
+val,58,0,0.000000000,0.236134970

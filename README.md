@@ -14,6 +14,14 @@ The midpoint rule increased agreement with the full-archive review list in all e
 
 When every prediction excluded its mapped basin group from training, the original thinning schedule still gave more matches to the full list. The estimated change in missed HF labels per 100 reviews was +0.21 in 2019 and +0.50 in 2018. Both basin-resampling intervals span zero. A temporal CNN, 21-day outages and three measured cloud calendars further tested the finding. An independent 2022 proxy failed the data compatibility check. The 2023 holdout remains unused.
 
+## What changes when the water measurement changes?
+
+[Reconstruction and decision audit](harmonization/README.md) · [Figure](harmonization/results/measurement.svg) · [All 28 date pairs](harmonization/results/decisions.csv)
+
+We reconstructed water cover from 12 Sentinel-2 L1C scenes. The 2019 wet validation observations agreed with archived fractions to a mean absolute difference of 0.011 percentage points. In 2022, 283 of 682 listed zero counts coincided with reconstructed water cover above 5%.
+
+On 76 locations observed on all eight 2022 dates, switching from counts to reconstructed fractions changed whether a reviewer could retrieve a date in **285 of 2,128** paired replays. Where both series produced a choice, the selected date changed in **4 of 597**. The same lakes recur across masks. This exploratory check isolates the retrieval step. We have yet to test the full classifier on a compatible external season.
+
 ## Read the original result
 
 Each entry is the mean number of additional lakes per review list, **midpoint minus random date**. The 2019 test has 20 reviews per replay. The 2018 transfer check has 67. Compare policies within a row.

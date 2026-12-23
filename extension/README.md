@@ -40,7 +40,7 @@ The FASTER measurements are thresholded pixel counts. The original lake records 
 
 The first policy appears to catch every HF label because it flags nearly every lake. The last leaves 42 lakes with fewer than two measurements, triggering median feature imputation. In three of the 144 masked trials there were fewer candidates than the planned 27 slots. We retained them and report both available and planned slots. The resulting comparison fails the measurement-compatibility check. It cannot establish transfer performance. See the [audit](results/proxy_audit.csv), [counts](results/proxy_intact.csv), [trials](results/proxy_trials.csv) and [intervals](results/proxy_intervals.csv).
 
-**Next test.** Reconstruct directly comparable Sentinel-2 L1C fractions with cloud rejection and fixed lake outlines. First reproduce a subset of known 2019 measurements. Then harmonize against 2022 and lock the model, review budget, practical effect threshold and exclusion rules before opening 2023 labels. The 2023 records were not scored or used for tuning.
+**Follow-up.** The [L1C reconstruction](../harmonization/README.md) reproduced selected 2019 fractions and tested eight 2022 dates. Changing the water measurement frequently changed whether the largest decline contained a recoverable observation. A complete season, prespecified outlines and a locked review policy are still required. The 2023 records were not scored or used for tuning.
 
 ## How the spatial test works
 

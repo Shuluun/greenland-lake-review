@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="584" viewBox="0 0 1080 584" role="img" aria-labelledby="title desc">
+<title id="title">Reconstructing Greenland surface water from Sentinel-2</title>
+<desc id="desc">Eight clear-favoured dates. Ignoring the L1C offset reduces mapped water. Some listed zero counts coincide with mapped water covering more than five percent of the lake outline.</desc>
+<rect width="1080" height="584" fill="#fbfcfa"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="36" y="37" fill="#00756b" font-size="14" font-weight="700" text-anchor="start">CENTRAL WEST GREENLAND    /    SENTINEL-2    /    22WEB</text>
+<text x="36" y="78" fill="#122f41" font-size="31" font-weight="700" text-anchor="start">How much of each lake outline looks like water?</text>
+<text x="36" y="111" fill="#415d6b" font-size="17" font-weight="400" text-anchor="start">2019 check   •   158 wet validation records   •   Mean absolute difference from the archive 0.011 percentage points</text>
+<line x1="36" x2="1044" y1="133" y2="133" stroke="#d6e3e5" stroke-width="1"/>
+<text x="36" y="171" fill="#122f41" font-size="21" font-weight="700" text-anchor="start">2022   /   Mean water cover by date</text>
+<circle cx="44" cy="205" r="5.5" fill="#00756b" stroke="white" stroke-width="1"/>
+<text x="57" y="211" fill="#00756b" font-size="16" font-weight="400" text-anchor="start">Offset applied</text>
+<circle cx="221" cy="205" r="5.5" fill="#ad5600" stroke="white" stroke-width="1"/>
+<text x="234" y="211" fill="#ad5600" font-size="16" font-weight="400" text-anchor="start">Offset omitted</text>
+<text x="533" y="211" fill="#415d6b" font-size="14" font-weight="400" text-anchor="end">Clear pairs</text>
+<line x1="125.0" x2="125.0" y1="230" y2="467" stroke="#d6e3e5" stroke-width="1"/>
+<text x="125.0" y="490" fill="#415d6b" font-size="14" font-weight="400" text-anchor="middle">0%</text>
+<line x1="201.75" x2="201.75" y1="230" y2="467" stroke="#d6e3e5" stroke-width="1"/>
+<text x="201.75" y="490" fill="#415d6b" font-size="14" font-weight="400" text-anchor="middle">20%</text>
+<line x1="278.5" x2="278.5" y1="230" y2="467" stroke="#d6e3e5" stroke-width="1"/>
+<text x="278.5" y="490" fill="#415d6b" font-size="14" font-weight="400" text-anchor="middle">40%</text>
+<line x1="355.25" x2="355.25" y1="230" y2="467" stroke="#d6e3e5" stroke-width="1"/>
+<text x="355.25" y="490" fill="#415d6b" font-size="14" font-weight="400" text-anchor="middle">60%</text>
+<line x1="432.0" x2="432.0" y1="230" y2="467" stroke="#d6e3e5" stroke-width="1"/>
+<text x="432.0" y="490" fill="#415d6b" font-size="14" font-weight="400" text-anchor="middle">80%</text>
+<text x="36" y="248" fill="#415d6b" font-size="15" font-weight="400" text-anchor="start">06 / 15</text>
+<line x1="130.96901519875" x2="132.08330163125" y1="243" y2="243" stroke="#8ca7a9" stroke-width="3"/>
+<circle cx="130.96901519875" cy="243" r="5.5" fill="#ad5600" stroke="white" stroke-width="1"/>
+<circle cx="132.08330163125" cy="243" r="5.5" fill="#00756b" stroke="white" stroke-width="1"/>
+<text x="533" y="248" fill="#415d6b" font-size="15" font-weight="400" text-anchor="end">161</text>
+<text x="36" y="278" fill="#415d6b" font-size="15" font-weight="400" text-anchor="start">06 / 28</text>
+<line x1="264.8992990475" x2="272.74868656" y1="273" y2="273" stroke="#8ca7a9" stroke-width="3"/>
+<circle cx="264.8992990475" cy="273" r="5.5" fill="#ad5600" stroke="white" stroke-width="1"/>
+<circle cx="272.74868656" cy="273" r="5.5" fill="#00756b" stroke="white" stroke-width="1"/>
+<text x="533" y="278" fill="#415d6b" font-size="15" font-weight="400" text-anchor="end">81</text>
+<text x="36" y="308" fill="#415d6b" font-size="15" font-weight="400" text-anchor="start">07 / 03</text>
+<line x1="388.054560215" x2="395.50312123624997" y1="303" y2="303" stroke="#8ca7a9" stroke-width="3"/>
+<circle cx="388.054560215" cy="303" r="5.5" fill="#ad5600" stroke="white" stroke-width="1"/>
+<circle cx="395.50312123624997" cy="303" r="5.5" fill="#00756b" stroke="white" stroke-width="1"/>
+<text x="533" y="308" fill="#415d6b" font-size="15" font-weight="400" text-anchor="end">81</text>
+<text x="36" y="338" fill="#415d6b" font-size="15" font-weight="400" text-anchor="start">07 / 08</text>
+<line x1="323.46967160500003" x2="331.21785925374996" y1="333" y2="333" stroke="#8ca7a9" stroke-width="3"/>
+<circle cx="323.46967160500003" cy="333" r="5.5" fill="#ad5600" stroke="white" stroke-width="1"/>
+<circle cx="331.21785925374996" cy="333" r="5.5" fill="#00756b" stroke="white" stroke-width="1"/>
+<text x="533" y="338" fill="#415d6b" font-size="15" font-weight="400" text-anchor="end">81</text>
+<text x="36" y="368" fill="#415d6b" font-size="15" font-weight="400" text-anchor="start">07 / 18</text>
+<line x1="203.82663779749998" x2="212.93640114624998" y1="363" y2="363" stroke="#8ca7a9" stroke-width="3"/>
+<circle cx="203.82663779749998" cy="363" r="5.5" fill="#ad5600" stroke="white" stroke-width="1"/>
+<circle cx="212.93640114624998" cy="363" r="5.5" fill="#00756b" stroke="white" stroke-width="1"/>
+<text x="533" y="368" fill="#415d6b" font-size="15" font-weight="400" text-anchor="end">78</text>
+<text x="36" y="398" fill="#415d6b" font-size="15" font-weight="400" text-anchor="start">07 / 28</text>
+<line x1="165.85082145500002" x2="171.75413251375" y1="393" y2="393" stroke="#8ca7a9" stroke-width="3"/>
+<circle cx="165.85082145500002" cy="393" r="5.5" fill="#ad5600" stroke="white" stroke-width="1"/>
+<circle cx="171.75413251375" cy="393" r="5.5" fill="#00756b" stroke="white" stroke-width="1"/>
+<text x="533" y="398" fill="#415d6b" font-size="15" font-weight="400" text-anchor="end">82</text>
+<text x="36" y="428" fill="#415d6b" font-size="15" font-weight="400" text-anchor="start">08 / 01</text>
+<line x1="235.63336589" x2="245.84995480375" y1="423" y2="423" stroke="#8ca7a9" stroke-width="3"/>
+<circle cx="235.63336589" cy="423" r="5.5" fill="#ad5600" stroke="white" stroke-width="1"/>
+<circle cx="245.84995480375" cy="423" r="5.5" fill="#00756b" stroke="white" stroke-width="1"/>
+<text x="533" y="428" fill="#415d6b" font-size="15" font-weight="400" text-anchor="end">163</text>
+<text x="36" y="458" fill="#415d6b" font-size="15" font-weight="400" text-anchor="start">08 / 19</text>
+<line x1="165.5315084525" x2="170.471174525" y1="453" y2="453" stroke="#8ca7a9" stroke-width="3"/>
+<circle cx="165.5315084525" cy="453" r="5.5" fill="#ad5600" stroke="white" stroke-width="1"/>
+<circle cx="170.471174525" cy="453" r="5.5" fill="#00756b" stroke="white" stroke-width="1"/>
+<text x="533" y="458" fill="#415d6b" font-size="15" font-weight="400" text-anchor="end">164</text>
+<line x1="560" x2="560" y1="155" y2="496" stroke="#d6e3e5" stroke-width="1"/>
+<text x="593" y="171" fill="#122f41" font-size="21" font-weight="700" text-anchor="start">2022   /   Listed observations</text>
+<text x="593" y="209" fill="#415d6b" font-size="16" font-weight="400" text-anchor="start">Share exceeding 5% mapped water cover</text>
+<text x="593" y="251" fill="#122f41" font-size="16" font-weight="700" text-anchor="start">Zero count</text>
+<text x="1037" y="251" fill="#122f41" font-size="16" font-weight="400" text-anchor="end">283 / 682   (41.5%)</text>
+<line x1="594" x2="1036" y1="274" y2="274" stroke="#dae7e6" stroke-width="14"/>
+<line x1="594" x2="777.4105571847507" y1="274" y2="274" stroke="#00756b" stroke-width="14"/>
+<text x="593" y="330" fill="#122f41" font-size="16" font-weight="700" text-anchor="start">Positive count</text>
+<text x="1037" y="330" fill="#122f41" font-size="16" font-weight="400" text-anchor="end">198 / 198   (100.0%)</text>
+<line x1="594" x2="1036" y1="353" y2="353" stroke="#dae7e6" stroke-width="14"/>
+<line x1="594" x2="1036.0" y1="353" y2="353" stroke="#00756b" stroke-width="14"/>
+<line x1="593" x2="1041" y1="389" y2="389" stroke="#d6e3e5" stroke-width="1"/>
+<text x="593" y="420" fill="#122f41" font-size="17" font-weight="700" text-anchor="start">Change of outline</text>
+<text x="593" y="449" fill="#415d6b" font-size="16" font-weight="400" text-anchor="start">On 343 paired dates and locations, changing the</text>
+<text x="593" y="473" fill="#415d6b" font-size="16" font-weight="400" text-anchor="start">outline shifted cover by 5.05 points on average</text>
+<text x="593" y="497" fill="#415d6b" font-size="16" font-weight="400" text-anchor="start">in absolute terms.</text>
+<line x1="36" x2="1044" y1="518" y2="518" stroke="#d6e3e5" stroke-width="1"/>
+<text x="36" y="546" fill="#415d6b" font-size="15" font-weight="400" text-anchor="start">The 2022 comparisons use clear observations within catalogue outlines. Both offsets use the same cloud filter.</text>
+<text x="36" y="569" fill="#415d6b" font-size="15" font-weight="400" text-anchor="start">Eight selected dates, repeated locations. The two water definitions differ. Neither establishes drainage mechanism.</text>
+</g></svg>
