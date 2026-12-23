@@ -49,8 +49,8 @@ def main():
     parser.add_argument(
         "--output",
         type=Path,
-        default=ROOT / "build",
-        help="Write to a new or empty directory.",
+        default=ROOT / "build" / "main",
+        help="Write to a new or empty directory (default: build/main).",
     )
     args = parser.parse_args()
     if not __debug__:

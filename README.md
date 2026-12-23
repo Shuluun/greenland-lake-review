@@ -1,87 +1,46 @@
-# Reviewing missed hydrofracture labels in Greenland lakes
+# Greenland lake review
 
-[中文摘要](docs/zh.md) · [Paired results](results/summary.csv) · [Data and citations](data/README.md) · [External validation plan](docs/validation.md)
+**Does restoring a missing observation help an analyst find more lakes that drained by hydrofracture?**
 
-**If an analyst can recover one missing observation per eligible lake, which date should they choose?** This exploratory study compares dates near the largest observed fall in water coverage with random available dates. It measures two outcomes separately. Does a review list look more like the original list? Does the reviewer actually find more missed expert hydrofracture (HF) labels?
+[中文入门](docs/zh.md) · [Study design](docs/study.md) · [Run the analysis](docs/reproduce.md) · [Next experiment](experiments/README.md) · [Sources](data/README.md)
 
-The midpoint rule increased agreement with the full-archive review list in all eight comparisons. The gain in HF labels was much less stable. When screening used only retained measurements and training excluded nearby lakes, the mean difference was **0.000 in 2019 and +0.002 in 2018**. The results give little reason to prefer the midpoint rule in this setting. They leave uncertainty about other seasons and regions.
+A reviewer can restore one archived water-cover reading per eligible lake. One rule chooses the date nearest the midpoint of the largest observed drop. The other picks a random missing reading from the same lake and season. Both then rank lakes for review. The question is whether the shortlist contains more lakes that experts classified as hydrofracture (HF) but the model missed.
 
-![Eight comparisons of changes in HF labels recovered and overlap with the original list](results/retrieval.svg)
+**The midpoint rule reproduced the original shortlist more closely in all eight comparisons. Its advantage in finding missed HF labels nearly disappeared under stricter screening.** With candidates chosen from retained dates and nearby training lakes excluded, the mean gain per list was **0.000 in 2019** and **+0.002 in 2018**.
 
-## Basin-held-out follow-up
+![Eight paired comparisons. In the final two rows, improved agreement with the original list coexists with almost no change in expert HF hits.](results/retrieval.svg)
 
-[Read the follow-up and reproduce it](extension/README.md) · [Interval figure](extension/results/basins.svg) · [2022 transfer diagnostic](extension/results/proxy_intact.csv)
+[Inspect the table](results/summary.csv) · [Download the interactive comparison](docs/explorer.html) using **Download raw file**, then open it locally. Change year, screening and training distance to see all 500 paired outcomes per setting.
 
-When every prediction excluded its mapped basin group from training, the original thinning schedule still gave more matches to the full list. The estimated change in missed HF labels per 100 reviews was +0.21 in 2019 and +0.50 in 2018. Both basin-resampling intervals span zero. A temporal CNN, 21-day outages and three measured cloud calendars further tested the finding. An independent 2022 proxy failed the data compatibility check. The 2023 holdout remains unused.
+## What the averages hide
 
-## What changes when the water measurement changes?
+In 2018, each policy shortlisted 67 lakes after restoring an average of 344.34 readings. The midpoint rule found more HF labels in 223 replays, the same number in 70 and fewer in 207. Across all 500 replays it gained **one hit in total**. Repeated masks reuse the same lakes. A mean near zero leaves room for meaningful gains or losses elsewhere.
 
-[Reconstruction and decision audit](harmonization/README.md) · [Figure](harmonization/results/measurement.svg) · [All 28 date pairs](harmonization/results/decisions.csv)
+| Question | Evidence | Boundary |
+|---|---|---|
+| Does the screen matter? | [2018–19 replay](docs/study.md) across 1,679 lake-seasons | Screening before date removal uses information unavailable afterwards. Both seasons informed development. |
+| What if training excludes each test basin group? | [Basin checks](extension/README.md) found +0.21 and +0.50 HF hits per **100 reviews** in 2019 and 2018 | Both basin resampling intervals span zero. These units differ from the per-list figure above. |
+| Can a new year use the same water measure? | [Sentinel-2 measurement audit](harmonization/README.md) on 12 scenes. Switching measures changed retrieval eligibility in 285 of 2,128 paired 2022 comparisons. | Only 4 of 597 joint selections changed date. This covers 76 locations on eight selected dates. The classifier was never evaluated in this check. |
 
-We reconstructed water cover from 12 Sentinel-2 L1C scenes. The 2019 wet validation observations agreed with archived fractions to a mean absolute difference of 0.011 percentage points. In 2022, 283 of 682 listed zero counts coincided with reconstructed water cover above 5%.
+## Start here
 
-On 76 locations observed on all eight 2022 dates, switching from counts to reconstructed fractions changed whether a reviewer could retrieve a date in **285 of 2,128** paired replays. Where both series produced a choice, the selected date changed in **4 of 597**. The same lakes recur across masks. This exploratory check isolates the retrieval step. We have yet to test the full classifier on a compatible external season.
-
-## Read the original result
-
-Each entry is the mean number of additional lakes per review list, **midpoint minus random date**. The 2019 test has 20 reviews per replay. The 2018 transfer check has 67. Compare policies within a row.
-
-| Year | Candidate screen | Training | Extra HF labels | Extra matches to full list |
-|---|---|---|---:|---:|
-| 2019 | Before date removal | Original | +0.668 | +1.026 |
-| 2018 | Before date removal | Original | −0.358 | +1.298 |
-| 2019 | Before date removal | 1 km exclusion | +0.402 | +0.826 |
-| 2018 | Before date removal | 1 km exclusion | −0.646 | +1.476 |
-| 2019 | Retained dates only | Original | +0.084 | +0.296 |
-| 2018 | Retained dates only | Original | +0.152 | +0.870 |
-| 2019 | Retained dates only | 1 km exclusion | 0.000 | +0.184 |
-| 2018 | Retained dates only | 1 km exclusion | +0.002 | +0.424 |
-
-**Why the screen matters.** The first four rows hold the original candidate list fixed to isolate reranking. They implicitly use data that a reviewer would lack after observations were lost. The last four rebuild eligibility from retained measurements once, before retrieval. This later, exploratory check changes the set of possible misses. It can even change the sign of the comparison in 2018. Neither arm observes hidden water values before choosing a date.
-
-**What an average can hide.** In the final row, midpoint wins 223 times, ties 70 times and loses 207 times. Across 500 paired replays, the total difference is one HF hit. These are repeated perturbations of the same 679 lakes. There is no evidence here of statistical equivalence.
-
-## Reproduce offline
-
-The extracts are included. With Python 3.12, the quick audit uses only the standard library.
+With Python 3.12, these commands use only the standard library and bundled files.
 
 ```bash
-python run.py --check
+python check.py
+python experiments/visibility.py experiments/example.csv
 ```
 
-For the full analysis, create an environment and install the pinned scientific packages once. The following commands use a POSIX shell.
+The first command checks saved evidence and runs unit tests. The second prints **fictional** examples of image selection. For the model fits, spatial checks and raw-scene steps, see the [reproduction guide](docs/reproduce.md).
 
-```bash
-python3.12 -m venv .venv
-source .venv/bin/activate
-python -m pip install -r requirements.txt
-python run.py
-```
+## Open question
 
-The runner fits the models, regenerates the trials and figure, audits the selections, and compares every summary row against the version here. Output goes to `build/`. For another run, choose an empty path with `python run.py --output build/another`. Existing results are protected. Tested with Python 3.12.16 on Linux. No GPU, credentials or remote service is needed after setup.
+Could the first clear view of the lake bed after a drop preserve evidence of a short-lived fracture scarp? The [image-selection prototype](experiments/README.md) compares three schedules under a matched image budget. It has no access to expert labels. A real test still needs usable imagery, blinded evaluation, compatible labels and a frozen protocol. The 2023 holdout remains untouched.
 
-## Design
+## Research record
 
-1. **Screen.** Fit five-class L2 logistic regression on 600 lakes from the official 2019 split. Reserve 200 each for validation and testing. Check transfer to the 679 labelled lakes from 2018. Model A uses ten seasonal features from the water fraction and calendar. Lakes with a predicted class other than HF can enter review. Rank by HF score and break ties by ID. Labels enter evaluation only on the test sets.
-2. **Remove dates.** For each season, generate 500 masks. Keep 82 of the 153 calendar dates from May through September, shared across lakes. Original missing values stay missing. An eligible candidate has a positive drop between consecutive visible observations with a valid hidden record strictly inside its largest such drop.
-3. **Retrieve and review.** Recover exactly one reading per eligible candidate. Compare the nearest valid date to the interval midpoint, a uniform hidden date from the same lake across the season, and a uniform hidden date within the interval. Recompute scores and review the top 10% of the entire evaluation split, rounded down, from the screened candidates. Candidates without a retrieval remain rankable. The number of retrievals is matched within a comparison and differs from the review count. In the final two rows the means are 94.832 and 344.340 retrievals per replay.
-4. **Check proximity.** Of 679 lakes in 2018, 364 share positive area with a 2019 training outline. Removing training polygons closer than 1 km to any evaluation outline leaves 564 training lakes for the 2019 test and 229 for 2018. Each exclusion refits the classifier. This changes sample size and composition. Separation alone cannot establish independent catchments.
+- [Reference result snapshot](https://github.com/Shuluun/greenland-lake-review/tree/b54b27ff6efbc9ec6667c70b0ed19c2254ca06a0) · [Historical validation plan](docs/validation.md) · [How to extend the study](CONTRIBUTING.md)
+- Water series from [Dunmire et al.](https://doi.org/10.5281/zenodo.14587026) and expert labels from [Rines et al.](https://doi.org/10.25740/sf350xp4038). The scalar replay uses a separate classifier from the [published image study](https://doi.org/10.5194/essd-18-9159-2026).
+- [Extract credits and licensing](data/README.md) · [Basin and cloud inputs](extension/README.md) · [Sentinel-2 and catalogue credits](harmonization/README.md#attribution). Contains modified Copernicus Sentinel data (2019, 2022).
 
-## Inspect the evidence
-
-| Path | What it contains |
-|---|---|
-| [results/observed_pool.csv](results/observed_pool.csv) and [results/restore.csv](results/restore.csv) | Trial counts under retained-date and full-archive screening. The 4,000 rows reuse masks across designs. |
-| [results/replay.csv](results/replay.csv) | Original 5%, 10% and 20% budget tests. With intact dates, adding the decline interval gives 7 vs 7 HF hits in 2019 and 7 vs 8 in 2018 at 10%. |
-| [results/spatial.csv](results/spatial.csv) | Original ranking, geographic restrictions and 1 km or 5 km training exclusions on intact dates. |
-| [results/sensitivity.csv](results/sensitivity.csv) | Full-screen-only label weights and contributions. Removing one contribution holds the rankings fixed. |
-| [src/](src/) and [tests/](tests/) | Analysis scripts, independent checks of dates, spatial distances, rankings, trial counts and upstream data. |
-| [docs/](docs/) | Historical plans, their sequence and the proposed external test. The plans were internal and exploratory. |
-
-The full run also writes the actual masks, selected dates and lists in `restore_draws.npz`, including the rebuilt pools. The archive indexes dates from 0 on May 1. Retrieval arrays follow midpoint, random season and random interval order. Rankings begin with the no-retrieval comparator. Mask each by the corresponding pool when counting costs.
-
-## Scope and attribution
-
-The input is a scalar Sentinel-2 water series from [Dunmire et al.](https://doi.org/10.5281/zenodo.14587026) linked to [Rines et al. expert labels](https://doi.org/10.25740/sf350xp4038). This classifier is separate from the [published image model](https://doi.org/10.5194/essd-18-9159-2026). Expert classifications can be uncertain. The full archive itself contains gaps. Availability of hidden records is assumed known, so this replay cannot predict satellite tasking performance or establish a physical drainage duration. Both years informed exploration. The follow-up reports a separate 2022 feasibility test. No compatible external year has yet been validated.
-
-See [data credits, extract changes and CC BY 4.0 terms](data/README.md). This repository records an exploratory computational analysis. It makes no claim of peer review or endorsement by the data providers.
+This exploratory analysis has no peer-review or provider endorsement. It evaluates decisions in an archive. It cannot establish the physical cause or exact timing of a drainage event.

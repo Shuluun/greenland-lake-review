@@ -11,7 +11,13 @@ from external import inputs
 
 p = argparse.ArgumentParser(description=__doc__)
 p.add_argument("folder", type=Path)
-p.add_argument(
+extras = p.add_mutually_exclusive_group()
+extras.add_argument(
+    "--mat-only",
+    action="store_true",
+    help="Only get the three catalogue files for the scene audit",
+)
+extras.add_argument(
     "--clouds",
     action="store_true",
     help="Also fetch the three 2018/2019 Stanford donor images (~313 MB)",
@@ -65,11 +71,17 @@ if not __debug__:
     p.error("Assertions must be enabled.")
 for key, u in sources.items():
     fetch(key, u, "sha256", inputs[key][0])
-for name, num, checksum in [
-    ("basins_hybrid_500m.gpkg", 115711, "bbe44ba14d20e61ebb8c9d71e36c283a"),
-    ("basins_hybrid_100m.tif", 115705, "c82ee929435fc81687e51e5fed5d321b"),
-]:
-    fetch(name, f"https://dataverse.geus.dk/api/access/datafile/{num}", "md5", checksum)
+if not args.mat_only:
+    for name, num, checksum in [
+        ("basins_hybrid_500m.gpkg", 115711, "bbe44ba14d20e61ebb8c9d71e36c283a"),
+        ("basins_hybrid_100m.tif", 115705, "c82ee929435fc81687e51e5fed5d321b"),
+    ]:
+        fetch(
+            name,
+            f"https://dataverse.geus.dk/api/access/datafile/{num}",
+            "md5",
+            checksum,
+        )
 if args.clouds:
     for lake, digest in donors.items():
         name = lake + ".nc"

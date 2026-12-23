@@ -57,10 +57,10 @@ python -m pip install -r harmonization/requirements.txt
 python harmonization/verify.py
 ```
 
-For a full replay allow about 3 GB of network traffic and additional free space for intermediate files. The shared download helper also retrieves two small GEUS files used by the earlier basin analysis. The extractor requires a fresh output directory and reuses verified source files. Only aggregated tables are published.
+For a full replay allow about 3 GB of network traffic and additional free space for intermediate files. Install `curl` first. The `--mat-only` option fetches the three catalogue files and skips the GEUS basin files. The extractor requires a fresh output directory and reuses verified source files. Only aggregated tables are published.
 
 ```bash
-python extension/fetch.py build/raw
+python extension/fetch.py build/raw --mat-only
 python harmonization/extract.py build/raw build/scenes build/observations
 python harmonization/summarize.py build/observations build/measurement
 python harmonization/figure.py build/measurement

@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Greenland lake review · Paired results</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f2f6f7;color:#153043;font:16px/1.45 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:960px;margin:0 auto;padding:30px 24px}
+header,footer,.legend{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{letter-spacing:1.3px;text-transform:uppercase;font-size:12px;font-weight:700;color:#00685e}
+h1{font:normal clamp(30px,4vw,43px)/1.12 Georgia,serif;letter-spacing:-1px;margin:16px 0 6px}
+p{margin:5px 0 13px}small,footer,p{color:#475f71}small,footer{font-size:13px}
+a{color:#00665c}
+form{display:grid;grid-template-columns:1fr 2fr 2fr;gap:12px;margin:22px 0 10px}
+label{font-size:13px;font-weight:620;min-width:0}
+select{font:inherit;font-size:15px;color:#142f43;display:block;width:100%;border:1px solid #acbec9;border-radius:5px;background:white;padding:10px 8px;margin-top:6px}
+select:focus{outline:3px solid #1e9084}
+#design{font-size:14px;margin:10px 0 18px}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+article,section{background:white;border:1px solid #dbe5ea;border-radius:9px;padding:17px 22px}
+article{border-top:4px solid #0b726a}
+article:nth-child(2){border-color:#dbe5ea;border-top-color:#476a93}
+h2{font-size:17px;line-height:1.25;margin:0 0 7px}
+strong{display:block;font-size:36px;font-weight:620;letter-spacing:-1px;margin:0;color:#006c63}
+#overlap{color:#355d8b}
+section{margin:14px 0}
+#plot{display:flex;justify-content:center;align-items:end;height:160px;gap:5px;padding:0 0 16px}
+.bin{height:130px;flex:1;max-width:62px;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;font-size:12px}
+.bin span{margin:1px 0 3px}
+.bar{width:100%;flex:none;min-height:0;border-radius:4px 4px 0 0}
+.neg{color:#a53f1e}.zero{color:#456078}.pos{color:#00685e}
+.bar.neg{background:#bd5631}.bar.zero{background:#758b9e}.bar.pos{background:#00786f}
+.legend{border-top:1px solid #d9e3e9;font-size:14px;padding:11px 0 0}
+footer{margin-top:14px;border-top:1px solid #ccd9e2;padding-top:12px}
+#budget{font-size:14px}
+@media(max-width:640px){
+ main{padding:20px 14px}form,.cards{grid-template-columns:1fr;gap:8px}
+ article,section{padding:14px}strong{font-size:30px}#plot{gap:2px}.bin{font-size:10px}
+ select{font-size:16px;margin-top:2px}p{font-size:15px}.legend{gap:6px;font-size:13px}
+}
+</style>
+<main>
+<header><span>Central West Greenland</span><span>01 &nbsp; / &nbsp; Archive replay</span></header>
+<h1>Which missing reading should be restored?</h1>
+<p>Choose the reading nearest the midpoint of a water-cover drop or a random hidden reading from the same lake and season. Each comparison uses the same retrieval budget.</p>
+<noscript>Enable JavaScript to choose a comparison or use the linked table below.</noscript>
+<form>
+<label>Season<select id="year"><option>2018</option><option>2019</option></select></label>
+<label>Candidate screen<select id="pool"><option value="observed">Retained dates only</option><option value="full">Full archive</option></select></label>
+<label>Training lakes<select id="model"><option value="buffer1">Exclude within 1 km</option><option value="original">Original split</option></select></label>
+</form>
+<div aria-live="polite">
+<p id="design"></p>
+<div class="cards">
+<article><h2>Extra expert HF labels found</h2><strong id="delta"></strong><small id="rates"></small></article>
+<article><h2>Extra matches to the original list</h2><strong id="overlap"></strong><small>Midpoint minus random, in lakes per review list</small></article>
+</div>
+<section>
+<h2>How often did the midpoint rule find more labels?</h2>
+<small>The horizontal axis gives the difference in expert hydrofracture (HF) hits. Each bar counts paired replays.</small>
+<div id="plot" role="img"></div>
+<div class="legend"><b class="neg" id="lost"></b><b class="zero" id="tied"></b><b class="pos" id="won"></b></div>
+</section>
+<p id="budget"></p>
+</div>
+<small>Both years informed the analysis. Each replay hides a different set of dates on the same lakes. The bars show variation across date masks. They cannot establish statistical equivalence or uncertainty across independent basins.</small>
+<footer><span>Paired results &nbsp; / &nbsp; 8 settings</span>
+<span><a href="https://github.com/Shuluun/greenland-lake-review/blob/main/results/summary.csv">Source table</a> &nbsp; · &nbsp; <a href="https://github.com/Shuluun/greenland-lake-review/blob/main/docs/study.md">Study design</a></span></footer>
+</main>
+<script>
+"use strict";
+const records = __DATA__;
+const el = id => document.getElementById(id);
+const signed = (x, places=3) => (x>0?"+":x<0?"−":"")+Math.abs(x).toFixed(places);
+function update() {
+  const [year,pool,model]=["year","pool","model"].map(id=>el(id).value);
+  const row=records[[year,pool,model].join("-")];
+  el("design").textContent=(pool==="full"
+    ?"Diagnostic only. This screen uses observations unavailable after date removal."
+    :"The model screens candidates before retrieval using only the remaining dates.")+
+    (model==="buffer1"?" The buffer also changes the training sample.":" Nearby train and test lakes can share catchments.");
+  el("delta").textContent=signed(row.hit_delta);
+  el("delta").style.color=row.hit_delta<0?"#a53f1e":"";
+  el("rates").textContent=row.midpoint.toFixed(3)+" midpoint vs "+row.random.toFixed(3)+" random hits per list";
+  el("overlap").textContent=signed(row.list_delta);
+  el("lost").textContent=row.losses+" fewer";
+  el("tied").textContent=row.ties+" tied";
+  el("won").textContent=row.wins+" more";
+  const plot=el("plot"), freq=new Map(row.hist);
+  plot.replaceChildren();
+  const max=Math.max(...freq.values()), limit=Math.max(...Array.from(freq.keys(), Math.abs));
+  const desc=[];
+  for(let i=-limit;i<=limit;i++){
+    const n=freq.get(i)||0, k=signed(i,0);
+    const bin=document.createElement("div"), count=document.createElement("span"),
+          bar=document.createElement("div"), axis=document.createElement("span");
+    count.textContent=n;
+    bar.className="bar "+(i<0?"neg":i>0?"pos":"zero");
+    bar.style.height=(n/max*94)+"px";
+    axis.textContent=k;
+    bin.className="bin";
+    bin.title=k+" HF hits in "+n+" replays";
+    desc.push(bin.title);
+    bin.append(count,bar,axis);
+    plot.append(bin);
+  }
+  plot.setAttribute("aria-label",desc.join(", "));
+  el("budget").textContent=row.trials+" paired replays on "+(year==="2018"?"679":"200")+" evaluation lakes. Each policy restored an average of "+
+    row.retrievals.toFixed(3)+" readings per replay and shortlisted "+row.k+
+    " lakes. Overlap counts matches to the list made before date removal.";
+}
+document.querySelector("form").addEventListener("change",update);
+update();
+</script>
+</html>

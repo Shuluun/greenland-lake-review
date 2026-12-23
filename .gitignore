@@ -6,3 +6,12 @@ __pycache__/
 .DS_Store
 .ipynb_checkpoints/
 extension/raw/
+
+# Local configuration and large source products
+.env
+.env.*
+*.SAFE/
+*.jp2
+*.nc
+*.mat
+*.gpkg
