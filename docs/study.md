@@ -2,7 +2,7 @@
 
 [Overview](../README.md) · [Reproduction guide](reproduce.md) · [Upcoming image comparison](../experiments/README.md)
 
-[中文摘要](../docs/zh.md) · [Paired results](../results/summary.csv) · [Data and citations](../data/README.md) · [External validation plan](../docs/validation.md)
+[Paired results](../results/summary.csv) · [Data and citations](../data/README.md) · [External validation plan](history/validation.md)
 
 **If an analyst can recover one missing observation per eligible lake, which date should they choose?** This exploratory study compares dates near the largest observed fall in water coverage with random available dates. It measures two outcomes separately. Does a review list look more like the original list? Does the reviewer actually find more missed expert hydrofracture (HF) labels?
 
@@ -20,9 +20,9 @@ When every prediction excluded its mapped basin group from training, the origina
 
 [Reconstruction and decision audit](../harmonization/README.md) · [Figure](../harmonization/results/measurement.svg) · [All 28 date pairs](../harmonization/results/decisions.csv)
 
-We reconstructed water cover from 12 Sentinel-2 L1C scenes. The 2019 wet validation observations agreed with archived fractions to a mean absolute difference of 0.011 percentage points. In 2022, 283 of 682 listed zero counts coincided with reconstructed water cover above 5%.
+I reconstructed water cover from 12 Sentinel-2 L1C scenes. The 2019 wet validation observations agreed with archived fractions to a mean absolute difference of 0.011 percentage points. In 2022, 283 of 682 listed zero counts coincided with reconstructed water cover above 5%.
 
-On 76 locations observed on all eight 2022 dates, switching from counts to reconstructed fractions changed whether a reviewer could retrieve a date in **285 of 2,128** paired replays. Where both series produced a choice, the selected date changed in **4 of 597**. The same lakes recur across masks. This exploratory check isolates the retrieval step. We have yet to test the full classifier on a compatible external season.
+On 76 locations observed on all eight 2022 dates, switching from counts to reconstructed fractions changed whether a reviewer could retrieve a date in **285 of 2,128** paired replays. Where both series produced a choice, the selected date changed in **4 of 597**. The same lakes recur across masks. This exploratory check isolates the retrieval step. I have yet to test the full classifier on a compatible external season.
 
 ## Read the original result
 

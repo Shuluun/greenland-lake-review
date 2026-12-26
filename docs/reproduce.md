@@ -1,6 +1,6 @@
 # Reproduce the Greenland lake study
 
-[Overview](../README.md) · [Methods and all eight estimates](study.md) · [中文入门](zh.md)
+[Overview](../README.md) · [Methods and all eight estimates](study.md)
 
 Commands below start at the repository root. Use Python 3.12 with assertions enabled. The analysis was tested on Linux. The first two steps need no account, download or installed scientific package once the repository is local.
 

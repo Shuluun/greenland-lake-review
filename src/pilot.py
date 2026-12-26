@@ -1,4 +1,4 @@
-"""Run locked exploratory scalar test. Source, exclusions and objectives in pilotplan.md."""
+"""Run locked exploratory scalar test. Source, exclusions and objectives in docs/history/pilotplan.md."""
 
 import json
 import sys

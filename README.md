@@ -1,8 +1,10 @@
 # Greenland lake review
 
+Shulun Gao · Beijing Normal University
+
 **Does restoring a missing observation help an analyst find more lakes that drained by hydrofracture?**
 
-[中文入门](docs/zh.md) · [Study design](docs/study.md) · [Run the analysis](docs/reproduce.md) · [Next experiment](experiments/README.md) · [Sources](data/README.md)
+[Study design](docs/study.md) · [Run the analysis](docs/reproduce.md) · [Next experiment](experiments/README.md) · [Sources](data/README.md)
 
 A reviewer can restore one archived water-cover reading per eligible lake. One rule chooses the date nearest the midpoint of the largest observed drop. The other picks a random missing reading from the same lake and season. Both then rank lakes for review. The question is whether the shortlist contains more lakes that experts classified as hydrofracture (HF) but the model missed.
 
@@ -18,7 +20,7 @@ In 2018, each policy shortlisted 67 lakes after restoring an average of 344.34 r
 
 | Question | Evidence | Boundary |
 |---|---|---|
-| Does the screen matter? | [2018–19 replay](docs/study.md) across 1,679 lake-seasons | Screening before date removal uses information unavailable afterwards. Both seasons informed development. |
+| Does the screen matter? | [2018–19 replay](docs/study.md) on 879 evaluation lake-seasons, 200 from 2019 and 679 from 2018. The labelled dataset has 1,679. | Screening before date removal uses information unavailable afterwards. Both seasons informed development. |
 | What if training excludes each test basin group? | [Basin checks](extension/README.md) found +0.21 and +0.50 HF hits per **100 reviews** in 2019 and 2018 | Both basin resampling intervals span zero. These units differ from the per-list figure above. |
 | Can a new year use the same water measure? | [Sentinel-2 measurement audit](harmonization/README.md) on 12 scenes. Switching measures changed retrieval eligibility in 285 of 2,128 paired 2022 comparisons. | Only 4 of 597 joint selections changed date. This covers 76 locations on eight selected dates. The classifier was never evaluated in this check. |
 
@@ -35,11 +37,15 @@ The first command checks saved evidence and runs unit tests. The second prints *
 
 ## Open question
 
-Could the first clear view of the lake bed after a drop preserve evidence of a short-lived fracture scarp? The [image-selection prototype](experiments/README.md) compares three schedules under a matched image budget. It has no access to expert labels. A real test still needs usable imagery, blinded evaluation, compatible labels and a frozen protocol. The 2023 holdout remains untouched.
+**How much does the first clear image after a drainage change a reviewer's confidence in the drainage mechanism?**
+
+Expert HF labels cannot serve as proof of a visible fracture scarp. In [Rines et al.](https://doi.org/10.5194/essd-18-9159-2026), labelers saw the whole season, and the protocol allows an HF label without a scarp. The planned test instead asks reviewers, blind to the published label, for mechanism probabilities before and after they see the first clear image. A midpoint image and a random image serve as controls. The published label probabilities suggest where to start: 57 of the 679 lakes from 2018 have an HF probability strictly between 0 and 1.
+
+The [image-selection prototype](experiments/README.md) picks the three images under a matched budget and has run on fictional data only. A real test still needs usable imagery, blinded reviewers and a frozen protocol. The 2023 holdout remains untouched.
 
 ## Research record
 
-- [Reference result snapshot](https://github.com/Shuluun/greenland-lake-review/tree/b54b27ff6efbc9ec6667c70b0ed19c2254ca06a0) · [Historical validation plan](docs/validation.md) · [How to extend the study](CONTRIBUTING.md)
+- [Reference result snapshot](https://github.com/Shuluun/greenland-lake-review/tree/b54b27ff6efbc9ec6667c70b0ed19c2254ca06a0) · [Historical plans](docs/history/)
 - Water series from [Dunmire et al.](https://doi.org/10.5281/zenodo.14587026) and expert labels from [Rines et al.](https://doi.org/10.25740/sf350xp4038). The scalar replay uses a separate classifier from the [published image study](https://doi.org/10.5194/essd-18-9159-2026).
 - [Extract credits and licensing](data/README.md) · [Basin and cloud inputs](extension/README.md) · [Sentinel-2 and catalogue credits](harmonization/README.md#attribution). Contains modified Copernicus Sentinel data (2019, 2022).
 

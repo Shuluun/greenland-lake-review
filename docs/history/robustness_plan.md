@@ -1,4 +1,7 @@
 # Follow-up protocol, prepared before the new robustness outputs
+
+> Historical document. It was first published in the same commit as the results ([`842b184`](https://github.com/Shuluun/greenland-lake-review/commit/842b184)), so the Git history cannot show that it was written before them.
+
 Prior scalar pilot and labels already inspected. This is exploratory, not a preregistration. No tuning on the new results. Original split, unweighted five-class model and fixed 10% budget primary. Score A uses 10 features. B adds log(1 + days) around the largest decline. Ties by lake ID. Fix non-HF candidates from A for each paired ranking comparison.
 
 1. Same random 82 of 153 May-September dates for every lake and both models, 500 masks, NumPy seed 22122026. Recompute summaries without interpolation. Freeze the 2019 test pool, labels and fitted models. Report recovered HF labels, shortlist overlap vs full data and paired change B minus A. Replicates are perturbations of one test set, not independent new lakes or actual clouds. Count cases with fewer than two observations and impute from training.

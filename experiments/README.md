@@ -1,8 +1,8 @@
 # Can a clearer view of the lake bed change the decision?
 
-[Home](../README.md) · [Prototype](visibility.py) · [Fictional panel](example.csv) · [Tests](../tests/test_visibility.py) · [Study plan template](plan-template.md)
+[Home](../README.md) · [Prototype](visibility.py) · [Fictional panel](example.csv) · [Tests](../tests/test_visibility.py)
 
-**Status — synthetic dry run.** There are no measured image-policy effects here. The earlier experiment restored scalar water readings. This one asks which image to show to a reviewer after a decline. A short-lived fracture scarp motivates the question. The [published image model](https://doi.org/10.5194/essd-18-9159-2026) already uses pixel validity. The comparison of review schedules is the question to investigate.
+**Status — synthetic dry run.** There are no measured image-policy effects here. The earlier experiment restored scalar water readings. This one asks how much the first clear image after a drainage changes a reviewer's confidence in the mechanism. A short-lived fracture scarp motivates the question. The [published image model](https://doi.org/10.5194/essd-18-9159-2026) already uses pixel validity. The comparison of image choices is the question to investigate.
 
 ## Try the six fictional cases
 
@@ -47,6 +47,6 @@ The window, comparator and unit of cost differ from the historical scalar experi
 ## What would justify a real test?
 
 - **Coverage first.** Use development dates and fixed outlines available before review. Verify quality-mask provenance, tile coverage, acquisition times and whether selecting the image itself requires paid inspection. If it does, account for that cost. Track exclusions by basin and reason.
-- **Independent assessment.** Freeze the screen before retrieval. Group neighbouring observations by basin. Hide reference labels and other policies' decisions from readers. Avoid a reader seeing multiple versions of the same case. Predefine how a visual decision changes the final shortlist and how to handle uncertain labels.
-- **Equal effort.** Keep the same candidate lakes, images per matched case, total review slots and time allowance. Report eligible-case coverage, extra expert HF labels found per 100 planned reviews, false alarms and uncertainty across basins. Compare the first-clear rule with both controls. Report original-list overlap separately.
-- **Stop or continue.** Fix a minimum sample size and useful effect before access to new outcomes. If reference definitions, coverage or group counts fail those criteria, report feasibility only. Do not tune on the withheld year. The [earlier external test plan](../docs/validation.md) concerns scalar retrieval and remains separate.
+- **Independent assessment.** Freeze the screen before retrieval. Group neighbouring observations by basin. Hide reference labels and other policies' decisions from readers. Avoid a reader seeing multiple versions of the same case. Record each reader's mechanism probabilities before and after the image.
+- **Equal effort.** Keep the same candidate lakes, images per matched case, total review slots and time allowance. Report eligible-case coverage, the change in mechanism probabilities, agreement between readers and uncertainty across basins. Compare the first-clear rule with both controls. Do not score against expert HF labels as if they proved a visible scarp: labelers saw the whole season, and the protocol allows an HF label without one.
+- **Stop or continue.** Fix a minimum sample size and useful effect before access to new outcomes. If reference definitions, coverage or group counts fail those criteria, report feasibility only. Do not tune on the withheld year. The [earlier external test plan](../docs/history/validation.md) concerns scalar retrieval and remains separate.

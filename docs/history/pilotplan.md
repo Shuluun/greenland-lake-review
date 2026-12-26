@@ -1,4 +1,7 @@
 # Timing experiment | exploratory lock before fitting any model
+
+> Historical document. It was first published in the same commit as the results ([`842b184`](https://github.com/Shuluun/greenland-lake-review/commit/842b184)), so the Git history cannot show that it was written before them.
+
 The published aggregate matrices and reader labels have been inspected. This protocol is neither a formal preregistration nor a clean-room external test. The proposed gap had not yet been evaluated at this point.
 Use original Dunmire et al. daily S2_water series in May–September with Rines et al. official 2019 training 600. No interpolation; retain finite observations. Fraction data only, no imagery. Missing observations do not necessarily indicate clouds. Scale percentages if necessary. Compare sklearn standardized L2 logistic five-class probabilities (C=1, max_iter=2000, no weighting) using:
 A maximum fractional coverage, last and first valid fraction, season mean, SD, largest absolute downward step (clipped to zero if no decline), pre-step level, day of post-step observation, maximum minus last, and fraction of season observed. Earliest maximum. Fit imputation on training only.

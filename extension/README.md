@@ -2,13 +2,13 @@
 
 [Overview](../README.md) · [Design and deviations](protocol.md) · [Original calendar comparison](results/bridge_intervals.csv) · [New masks](results/intervals.csv) · [2022 transfer diagnostic](results/proxy_intact.csv)
 
-A closer match to the original review list can be a poor guide to how many missed hydrofracture (HF) labels the reviewer will find. We compared one midpoint retrieval per eligible lake with one random retrieval from that same lake. We used the same initial screen and review budget in both arms. The label is an expert interpretation of drainage mechanism.
+A closer match to the original review list can be a poor guide to how many missed hydrofracture (HF) labels the reviewer will find. I compared one midpoint retrieval per eligible lake with one random retrieval from that same lake. I used the same initial screen and review budget in both arms. The label is an expert interpretation of drainage mechanism.
 
 ![Basin resampling intervals for review list overlap and missed HF labels](results/basins.svg)
 
 ## What held up under geographic separation?
 
-We replayed the original 500 calendar masks in each year and the same random retrieval draws. Each test lake received scores from a model trained outside its assigned basin group. Screening used the retained observations only. Effects are **midpoint minus random per 100 planned reviews**. Brackets show the 2.5th and 97.5th percentiles from resampling whole evaluation basins.
+I replayed the original 500 calendar masks in each year and the same random retrieval draws. Each test lake received scores from a model trained outside its assigned basin group. Screening used the retained observations only. Effects are **midpoint minus random per 100 planned reviews**. Brackets show the 2.5th and 97.5th percentiles from resampling whole evaluation basins.
 
 | Season | Evaluation lakes | Mapped basins | Extra full-list matches | Extra missed HF labels |
 |---|---:|---:|---:|---:|
@@ -21,16 +21,16 @@ The actual review counts were 20 and 67. Under the midpoint and random rules, th
 
 ## What changes under gaps and clouds?
 
-- **Continuous outages.** We removed 21 consecutive days at 24 evenly spaced starts. In 2019 and 2018 respectively, the change per 100 reviews was +0.42 and +0.25 for logistic regression (LR), and 0.00 and +0.06 for a temporal convolutional neural network (CNN). We also tested 24 scattered 21-day masks.
-- **Measured cloud calendars.** We selected the smallest 2018 lake file and the two smallest files from the 2019 training split by archive size. This convenience sample is geographically and seasonally limited. We required at least 90% valid lake coverage across six bands and at least 80% cloud or shadow flags among valid pixels. The three lake-seasons contributed 29, 11 and 12 heavy-cloud days. None of those 52 lake-days had a usable archived water fraction in the source series. Invalid imagery was counted separately. [Daily counts](inputs/clouds.csv)
-- **Transfer simulation.** We imposed those date patterns on available records, then simulated recovery. Real cloud-obscured water remains unknown. We used 12 random retrieval draws per donor and an equal-number-of-days random masking control. The three templates are the only distinct measured patterns. Cloud transfer yielded −0.28 and +0.83 for LR, and −1.53 and +0.46 for CNN. The direction varies across years. All four HF intervals span zero. [Trials](results/trials.csv) · [Means](results/summary.csv)
+- **Continuous outages.** I removed 21 consecutive days at 24 evenly spaced starts. In 2019 and 2018 respectively, the change per 100 reviews was +0.42 and +0.25 for logistic regression (LR), and 0.00 and +0.06 for a temporal convolutional neural network (CNN). I also tested 24 scattered 21-day masks.
+- **Measured cloud calendars.** I selected the smallest 2018 lake file and the two smallest files from the 2019 training split by archive size. This convenience sample is geographically and seasonally limited. I required at least 90% valid lake coverage across six bands and at least 80% cloud or shadow flags among valid pixels. The three lake-seasons contributed 29, 11 and 12 heavy-cloud days. None of those 52 lake-days had a usable archived water fraction in the source series. Invalid imagery was counted separately. [Daily counts](inputs/clouds.csv)
+- **Transfer simulation.** I imposed those date patterns on available records, then simulated recovery. Real cloud-obscured water remains unknown. I used 12 random retrieval draws per donor and an equal-number-of-days random masking control. The three templates are the only distinct measured patterns. Cloud transfer yielded −0.28 and +0.83 for LR, and −1.53 and +0.46 for CNN. The direction varies across years. All four HF intervals span zero. [Trials](results/trials.csv) · [Means](results/summary.csv)
 - **Model check.** Both rankers use the retained-date LR non-HF screen before retrieval. On intact records, CNN found 7 vs 6 for LR in 2019, then 7 vs 10 in 2018. CNN is a second ranking baseline. No model wins consistently here. [Intact counts](results/intact.csv)
 
 ## Why the 2022 transfer failed
 
 The [2022 Stevens catalogue](https://doi.org/10.5281/zenodo.19387942) contains 342 locations. Of 279 with a mechanism label, 276 enter this diagnostic after excluding three ambiguous crevasse cases. There are 32 HF labels. The seven mapped groups include one with 173 of the 276 lakes.
 
-The FASTER measurements are thresholded pixel counts. The original lake records are fractions within a fixed outline. We aligned 45 acquisition dates against peak observations and used the 43 dates inside May–September. Among 1,577 positive records, 62 fell outside the accompanying image lists. We kept three explicit treatments and rescaled each training and evaluation series by its visible peak. We never supplied expert event dates, interpolated values or mechanism labels to the scoring code.
+The FASTER measurements are thresholded pixel counts. The original lake records are fractions within a fixed outline. I aligned 45 acquisition dates against peak observations and used the 43 dates inside May–September. Among 1,577 positive records, 62 fell outside the accompanying image lists. I kept three explicit treatments and rescaled each training and evaluation series by its visible peak. I never supplied expert event dates, interpolated values or mechanism labels to the scoring code.
 
 | Interpretation of the counting series | Flagged HF | False HF flags | HF labels left for review | Hits in 27 reviews |
 |---|---:|---:|---:|---:|
@@ -38,17 +38,17 @@ The FASTER measurements are thresholded pixel counts. The original lake records 
 | Listed images plus all positive dates | 243 | 212 | 1 | 1 |
 | Positive counts only | 0 | 0 | 32 | 1 |
 
-The first policy appears to catch every HF label because it flags nearly every lake. The last leaves 42 lakes with fewer than two measurements, triggering median feature imputation. In three of the 144 masked trials there were fewer candidates than the planned 27 slots. We retained them and report both available and planned slots. The resulting comparison fails the measurement-compatibility check. It cannot establish transfer performance. See the [audit](results/proxy_audit.csv), [counts](results/proxy_intact.csv), [trials](results/proxy_trials.csv) and [intervals](results/proxy_intervals.csv).
+The first policy appears to catch every HF label because it flags nearly every lake. The last leaves 42 lakes with fewer than two measurements, triggering median feature imputation. In three of the 144 masked trials there were fewer candidates than the planned 27 slots. I retained them and report both available and planned slots. The resulting comparison fails the measurement-compatibility check. It cannot establish transfer performance. See the [audit](results/proxy_audit.csv), [counts](results/proxy_intact.csv), [trials](results/proxy_trials.csv) and [intervals](results/proxy_intervals.csv).
 
 **Follow-up.** The [L1C reconstruction](../harmonization/README.md) reproduced selected 2019 fractions and tested eight 2022 dates. Changing the water measurement frequently changed whether the largest decline contained a recoverable observation. A complete season, prespecified outlines and a locked review policy are still required. The 2023 records were not scored or used for tuning.
 
 ## How the spatial test works
 
-Projected lake centroids were matched to [GEUS hybrid drainage basins, V2.0](https://doi.org/10.22008/FK2/LPYDJA), 500 m ensemble product. The previous split shares mapped catchments with the original training set for all 200 test lakes and 678 of 679 other-year lakes. Seven outlines cross more than one basin, including three training lakes which we removed. Among the remaining 597 training lakes, a greedy assignment balanced training counts across five folds. Each model excludes its evaluation fold. We pool within-year scores from the five models. Boundary uncertainty and cross-fold calibration remain limitations.
+Projected lake centroids were matched to [GEUS hybrid drainage basins, V2.0](https://doi.org/10.22008/FK2/LPYDJA), 500 m ensemble product. The previous split shares mapped catchments with the original training set for all 200 test lakes and 678 of 679 other-year lakes. Seven outlines cross more than one basin, including three training lakes which I removed. Among the remaining 597 training lakes, a greedy assignment balanced training counts across five folds. Each model excludes its evaluation fold. I pool within-year scores from the five models. Boundary uncertainty and cross-fold calibration remain limitations.
 
 The logistic model uses ten seasonal summaries. The CNN takes daily water, a visibility channel and calendar phase through two learned 1D convolutions and a dense head. Each fold uses one fixed seed, 35 epochs and a five-class target. No hyperparameter search was performed. All pool membership is determined before recovery. Candidates with no valid retrieval remain rankable.
 
-We draw 500 paired basin samples with replacement. A sampled basin contributes all its lakes with the same multiplicity. Each draw recomputes the budget and both policy lists as well as the full-archive comparator. Counts at rank cutoffs respect duplicates. We also omit each basin in turn. The 100 m sensitivity changes the resampling boundaries only. Models and masks remain fixed across draws. These intervals exclude training and mask uncertainty. They do not demonstrate independent drainage physics, generalization to all of Greenland or statistical equivalence.
+I draw 500 paired basin samples with replacement. A sampled basin contributes all its lakes with the same multiplicity. Each draw recomputes the budget and both policy lists as well as the full-archive comparator. Counts at rank cutoffs respect duplicates. I also omit each basin in turn. The 100 m sensitivity changes the resampling boundaries only. Models and masks remain fixed across draws. These intervals exclude training and mask uncertainty. They do not demonstrate independent drainage physics, generalization to all of Greenland or statistical equivalence.
 
 ## Reproduce
 

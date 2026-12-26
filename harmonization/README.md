@@ -1,8 +1,8 @@
-# Can we measure water cover the same way in two melt seasons?
+# Can water cover be measured the same way in two melt seasons?
 
-[Main study](../README.md) · [中文摘要](../docs/zh.md) · [Design](design.md) · [Scene manifest](products.csv) · [Results](results/)
+[Main study](../README.md) · [Design](design.md) · [Scene manifest](products.csv) · [Results](results/)
 
-**A clear-day reconstruction worked. Substituting a catalogue zero for zero water cover did not.** We processed twelve Sentinel-2 L1C acquisitions over one tile in central west Greenland. The same blue/red rule closely reproduced the archived 2019 fractions. It also mapped water over more than 5% of the outline on 283 of 682 listed 2022 observations with zero catalogue counts. This is a disagreement between measurement definitions. Neither measure supplies field truth.
+**A clear-day reconstruction worked. Substituting a catalogue zero for zero water cover did not.** I processed twelve Sentinel-2 L1C acquisitions over one tile in central west Greenland. The same blue/red rule closely reproduced the archived 2019 fractions. It also mapped water over more than 5% of the outline on 283 of 682 listed 2022 observations with zero catalogue counts. This is a disagreement between measurement definitions. Neither measure supplies field truth.
 
 ![Water cover with and without metadata corrections, and the share above 5% by catalogue count](results/measurement.svg)
 
@@ -16,7 +16,7 @@
 
 **Why zero is ambiguous.** Of the 891 usable observations, 880 were listed in the companion image records. All 198 listed positive counts coincided with mapped cover above 5%. Among the 682 listed zeros, 283 (41.5%) crossed the same threshold, spanning 127 locations. Of those 283, 219 had less than 0.165 km² of mapped water and 64 had at least that much. These are mapped pixel totals inside an outline. They need not form a single connected lake. Size screening alone cannot be inferred from these numbers. The other 11 usable observations were unlisted and include two positive counts.
 
-**Coverage sensitivity.** After observing the coverage loss, we restricted analysis to the 76 catalogue footprints clear on all eight dates. Now 209 of 475 listed zeros (44.0%) exceeded 5% cover. Omitting one date at a time gave 40.2–49.6% for that fixed panel. The corresponding range over all available records was 38.2–52.0%. These are sensitivity ranges, not confidence intervals.
+**Coverage sensitivity.** After observing the coverage loss, I restricted analysis to the 76 catalogue footprints clear on all eight dates. Now 209 of 475 listed zeros (44.0%) exceeded 5% cover. Omitting one date at a time gave 40.2–49.6% for that fixed panel. The corresponding range over all available records was 38.2–52.0%. These are sensitivity ranges, not confidence intervals.
 
 ## Did the discrepancy change the review decision?
 
